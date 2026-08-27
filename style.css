@@ -53,16 +53,8 @@ body{
   display:flex;gap:6px;overflow-x:auto;padding:10px 12px;
   position:sticky;top:78px;z-index:49;background:var(--bg);
   scrollbar-width:none;
-  /* 右侧渐变提示：当还有未显示的入口时给出可滑动的视觉线索 */
-  -webkit-mask-image:linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
-  mask-image:linear-gradient(to right, #000 0, #000 calc(100% - 24px), transparent 100%);
 }
 .main-nav::-webkit-scrollbar{display:none}
-.main-nav::after{
-  content:"";position:absolute;right:0;top:0;bottom:0;width:28px;
-  background:linear-gradient(to right, transparent, rgba(247,245,242,.95));
-  pointer-events:none;
-}
 .nav-chip{
   flex:0 0 auto;border:1px solid var(--line);background:var(--card);
   padding:8px 13px;border-radius:20px;font-size:14px;font-weight:600;color:var(--ink-2);

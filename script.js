@@ -657,10 +657,6 @@
   /* ---------- 备忘 ---------- */
   function renderMemo() {
     var html = "";
-    html += '<div class="section-title">⚠️ 待确认事项（攻略内部存在出入，未擅自修改原计划）</div>';
-    D.pending.forEach(function (p) {
-      html += '<div class="pending-item"><div class="pd-title">❓ ' + esc(p.title) + '</div><div class="pd-detail">' + esc(p.detail) + '</div></div>';
-    });
     html += '<div class="section-title">🧭 出发前检查清单（点击勾选）</div><div class="card" data-checkgroup="memo">';
     D.checklist.forEach(function (c) {
       html += '<div class="checklist-when">⏰ ' + esc(c.when) + '</div>';
