@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#f7f5f2">
+<title>行程工作台</title>
+<link rel="stylesheet" href="style.css?v=20260827d">
+<link rel="icon" type="image/png" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<header class="app-header">
+  <div class="header-top">
+    <div class="trip-title">
+      <span class="flag">🔒</span>
+      <div>
+        <div class="tt-main">行程工作台</div>
+        <div class="tt-sub" id="hdrSub">···</div>
+      </div>
+    </div>
+    <div class="clock" id="clock">--:--</div>
+  </div>
+  <div class="progress-wrap">
+    <div class="progress-label" id="progressLabel">···</div>
+    <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  </div>
+</header>
+
+<nav class="main-nav" id="mainNav">
+  <button class="nav-chip active" data-tab="today">📍 今天</button>
+  <button class="nav-chip" data-tab="all">🗓 全部行程</button>
+  <button class="nav-chip" data-tab="tickets">🎫 预约/票券</button>
+  <button class="nav-chip" data-tab="transport">🚆 交通</button>
+  <button class="nav-chip" data-tab="food">🍣 餐饮</button>
+  <button class="nav-chip" data-tab="shopping">🛍️ 购物</button>
+  <button class="nav-chip" data-tab="hotels">🏨 住宿</button>
+  <button class="nav-chip" data-tab="memo">📝 备忘</button>
+</nav>
+
+<main id="view" class="view"></main>
+
+<button class="quick-btn" id="quickBtn" title="只看关键事项">⚡<span>只看关键</span></button>
+
+<div class="quick-overlay" id="quickOverlay" hidden>
+  <div class="quick-panel">
+    <div class="quick-head">
+      <span>⚡ 只看关键事项</span>
+      <button class="quick-close" id="quickClose">✕ 关闭</button>
+    </div>
+    <div class="quick-body" id="quickBody"></div>
+  </div>
+</div>
+
+<footer class="app-footer">内容已加密 · 仅供授权使用者参考</footer>
+
+<script src="data.js?v=20260827d"></script>
+<script src="script.js?v=20260827d"></script>
+</body>
+</html>
